@@ -2,7 +2,7 @@
   description = "prometheus exporter for plex media server";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/master";
     systems.url = "github:nix-systems/default";
   };
 
@@ -24,7 +24,7 @@
           "cmd/prometheus-plex-exporter"
         ];
         src = ./.;
-        vendorHash = "sha256-oFDqwLIdDVZ02rARKNMnCYEWs7tVoa1CvJAOHBsQG/o=";
+        vendorHash = "sha256-5OPjVbmXHQvq7H630JY7L7y/mIsyWp0rt7b4rURUvuA=";
         meta.mainProgram = "prometheus-plex-exporter";
       };
     });
